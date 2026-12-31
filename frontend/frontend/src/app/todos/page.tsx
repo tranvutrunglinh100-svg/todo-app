@@ -55,7 +55,7 @@ async function TodoList() {
 export default function TodosPage() {
   return (
     <main style={{ padding: 24 }}>
-      <h1 style={{ fontSize: 24, fontWeight: 'bold' }}>Danh sach cong viec</h1>
+      <h1 style={{ fontSize: 24, fontWeight: 'bold' }}>Viec cua nhom</h1>
 
       <form action={addTodo} style={{ margin: '12px 0' }}>
         <input
